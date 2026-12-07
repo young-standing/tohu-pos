@@ -1,0 +1,6 @@
+BEGIN;
+
+ALTER TABLE sales
+ADD COLUMN IF NOT EXISTS checkout_response JSONB;
+
+COMMIT;
